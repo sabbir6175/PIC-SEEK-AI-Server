@@ -8,8 +8,8 @@ const client = new MongoClient(process.env.URI, {
   },
 });
 
-const db = client.db("my-ai-server-db");
-const imageCollection = db.collection("images");
+const db = client.db("PICSEEKAI");
+const imageCollection = db.collection("Image");
 const commentCollection = db.collection("comments");
 
 async function connectDB() {
